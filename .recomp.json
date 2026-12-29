@@ -1,0 +1,40 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Soul Edge",
+  "wikidata": "Q1418354",
+  "system": "PS1",
+  "type": "recomp",
+  "project": "KLRS-013",
+  "status": "released",
+  "targets": [
+    "Windows",
+    "Android"
+  ],
+  "toolchain": [
+    "ps1_lifter",
+    "TinyCC (libtcc)",
+    "SDL2"
+  ],
+  "approach": "Bring-your-own static recompilation lifting MIPS R3000A game executables to C and compiling locally/on-device with TinyCC (libtcc) over a custom PS1 and Namco System 11 hardware runtime.",
+  "original": {
+    "region": "USA",
+    "serial": "SLUS-00240"
+  },
+  "maintainers": [
+    {
+      "name": "Killers' Heaven",
+      "link": "https://killersheaven.com"
+    }
+  ],
+  "links": [
+    {
+      "label": "Repository",
+      "url": "https://github.com/killersheaven/soul-edge-recomp"
+    },
+    {
+      "label": "Project Page",
+      "url": "https://killersheaven.com"
+    }
+  ],
+  "notes": "No game data is distributed. Requires your own Soul Blade PS1 disc image (SLUS-00240) or Namco System 11 Soul Edge Ver. I / II arcade ROM set (SO1/SO3/SO4). Includes intro FMV playback, XA/SPU audio, and C352/M37710 arcade audio."
+}
