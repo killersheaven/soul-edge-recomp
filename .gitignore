@@ -1,0 +1,9 @@
+build/
+*.apk
+*.keystore
+*.p12
+*.jks
+*-password.txt
+*.bin
+*.img
+*.mcd
