@@ -1,27 +1,58 @@
-# Soul Edge / Soul Blade — v0.1.0-alpha (BYO Pre-release)
+# Soul Edge / Soul Blade Recompiled
 
-Static recompilation of *Soul Edge* / *Soul Blade* (© 1995, 1996 Namco Ltd.).
-**RECOMPILED BY KILLERS' HEAVEN, 2026**
+Native Android, Windows and Linux port of Namco's 1996 PlayStation fighter *Soul Blade* and its System 11 arcade original, *Soul Edge*.
 
-> **Bring Your Own Game Files:** No ROMs, disc images, or copyrighted game data are included in this release. All executable code is lifted and compiled on-device/locally from your own legally owned copy using TinyCC (`libtcc`).
+Recompiled by Killers' Heaven, 2026. Project KLRS-013.
 
-## Downloads
-- `Soul-Edge-v0.1.0-alpha-android-arm64.apk` — Android arm64-v8a BYO app (16 KiB page-aligned, v2+v3 signed)
-- `Soul-Edge-v0.1.0-alpha-windows-x64.zip` — Windows x64 BYO build (`soulblade_byo.exe`, `libtcc.dll`, `THIRD-PARTY-NOTICES.txt`)
-- `SHA256SUMS.txt` — SHA-256 checksums for verification
+Game files are not included. The program builds the game on your device from your own disc image or arcade ROMs.
 
-## What's Included
-- **PlayStation Soul Blade:** Runs `SLUS_002.40` (USA / USA Rev 1) with intro FMV playback, XA streaming audio, SPU sound effects, memory card saves, and original frame pacing (`ORIGINAL (30/60)` or `UNCAPPED`). Smooth 60 FPS frame interpolation has been removed for Soul Edge / Soul Blade.
-- **Namco System 11 Arcade Support:** Supports Soul Edge Ver. II (SO4 Asia / SO3 US) and Ver. I (SO3 US / SO1 Japan) with C352/M37710 audio ROM support, Free Play, Start Credits, Boot to Test Menu, and persistent EEPROM NVRAM.
-- **Killers' Heaven Launcher & Live In-Game Menu:** Matches *The Grid* menu style with crisp DejaVu Sans Bold rendering, display scaling (1x–4x), linear/nearest filtering, aspect ratios (4:3 / 16:9 / Stretch), audio mixer, and rebindable gamepad/keyboard controls.
-- **In-Game Menu Shortcut & Return to Launcher:** Press `L3+R3`, `SELECT+L1+R1`, `Guide`/`Menu`, `F1`/`Esc`, Android `Back`, or tap the top-right corner during gameplay (including during FMVs) to open the live menu. Includes `CONTROLS` and `RETURN TO LAUNCHER` (returns directly to the launcher without replaying the splash screen).
+## Download
 
-## Required Game Files
-Place your own files in the app's external storage folder (Android: `/sdcard/Android/data/com.killersheaven.soulblade.byo/files/`):
-- **PS1:** `.bin`/`.img` disc image containing `SLUS_002.40`
-- **Arcade SO4:** `souledge_v2_so4.exe`, `_prg.bin`, `banked16m.bin`
-- **Arcade SO3 / SO1:** `_ram.bin`, `_prg.bin`, `banked16m.bin`
-- **Optional Arcade Audio ROMs:** `c76.bin`, `so1wave.8k`, `so1sprog(c).6d`
+Get the latest build for each platform from [Releases](https://github.com/killersheaven/soul-edge-recomp/releases).
 
-## Disclaimer
-Unofficial fan preservation project. Not affiliated with or endorsed by Namco Ltd.
+- Android 7 or newer, ARM64
+- Windows, x64
+- Linux, x64, with SDL2 and glibc 2.38 or newer
+
+All builds are alpha releases. Linux has had the least testing.
+
+To update on Android, install the new APK over the old one. Uninstalling first can delete your saves.
+
+## Supported versions
+
+| Version | Required files |
+|---|---|
+| Soul Blade (PlayStation, USA) | `.bin` or `.img` disc image, SLUS-00240 |
+| Soul Edge Ver. II (SO4) | `souledge_v2_so4.exe`<br>`souledge_v2_so4_prg.bin`<br>`souledge_banked16m.bin` |
+| Soul Edge Ver. I, US (SO3) | `souledge_v1_us_so3_ram.bin`<br>`souledge_v1_us_so3_prg.bin`<br>`souledge_banked16m.bin` |
+| Soul Edge Ver. I, Japan (SO1) | `souledge_v1_jp_so1_ram.bin`<br>`souledge_v1_jp_so1_prg.bin`<br>`souledge_banked16m.bin` |
+
+Arcade sound also needs `c76.bin`, `so1wave.8k`, and either `so1sprog.6d` or `so1sprogc.6d`. Keep each arcade set in its own folder.
+
+## Android setup
+
+1. Copy your game files to the device.
+2. In the app, open Options and select Choose Game Folder.
+3. Pick the folder. Subfolders are searched as well.
+
+If you add files later, use Rescan Game Folder.
+
+## Features
+
+- Internal resolution from 1x to 4x
+- 4:3, 16:9 and full-screen display
+- Gamepad, keyboard and touch controls, with button remapping
+- PlayStation memory card saves
+- Arcade free play, credit settings and operator test menu
+
+Press L3+R3 or Select+L1+R1 during play to open the menu.
+
+## Building
+
+The Android source is in this repository. See [BUILDING.md](BUILDING.md).
+
+## Legal
+
+*Soul Edge* and *Soul Blade* © 1995, 1996 Namco Ltd. This is an unofficial, non-commercial project and is not affiliated with or endorsed by Namco or Bandai Namco.
+
+SDL2, TinyCC, stb_truetype, DejaVu Sans Bold and Courier Prime are used under their own licenses. See [third-party notices](tools/THIRD-PARTY-NOTICES-BYO.txt).

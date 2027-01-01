@@ -8,6 +8,7 @@
   "status": "released",
   "targets": [
     "Windows",
+    "Linux",
     "Android"
   ],
   "toolchain": [
@@ -36,5 +37,5 @@
       "url": "https://killersheaven.com"
     }
   ],
-  "notes": "No game data is distributed. Requires your own Soul Blade PS1 disc image (SLUS-00240) or Namco System 11 Soul Edge Ver. I / II arcade ROM set (SO1/SO3/SO4). Includes intro FMV playback, XA/SPU audio, and C352/M37710 arcade audio."
+  "notes": "No game data is distributed. Requires your own Soul Blade PS1 disc image (SLUS-00240) or Namco System 11 Soul Edge Ver. I / II arcade ROM set (SO1/SO3/SO4). Includes intro FMV playback, XA/SPU audio, and C352/M37710 arcade audio. Android v0.2.1-alpha source is in the repository; Windows and Linux remain at v0.2.0-alpha."
 }
